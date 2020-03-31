@@ -8,7 +8,7 @@ Ik heb goed opgelet op het contrast. Zo gaf Chrome aan dat het contrast eerst ni
 
 ![Contrast Ratio Blauw - Wit](https://user-images.githubusercontent.com/23479038/78035108-f0aec500-7368-11ea-8d2d-76648e3d272c.png)
 
-![Contrast Ratio Donker Grijs - Geel](https://user-images.githubusercontent.com/23479038/78035111-f1dff200-7368-11ea-8393-4f4b6f0eb0a8.png")
+![Contrast Ratio Donker Grijs - Geel](https://user-images.githubusercontent.com/23479038/78035111-f1dff200-7368-11ea-8393-4f4b6f0eb0a8.png)
 
 Verder heb ik ook nog getest of de website ook goed met het toestenbord te gebruiken is in Chrome, Firefox en Safari. En dat was het geval. Daar liep ik tegen geen problemen aan.
 
